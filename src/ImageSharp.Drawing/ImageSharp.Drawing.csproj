@@ -20,7 +20,7 @@
   
   <ItemGroup>
     <PackageReference Include="Nedev.Fonts" Version="1.0.0" />
-    <PackageReference Include="Nedev.ImageSharp" Version="1.0.1" />
+    <PackageReference Include="Nedev.ImageSharp" Version="1.0.2" />
   </ItemGroup>
   <ItemGroup>
     <None Include="..\..\README.md" Pack="true" PackagePath="" />
