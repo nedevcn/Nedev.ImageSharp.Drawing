@@ -1,0 +1,21 @@
+// Copyright (c) Six Labors.
+// Licensed under the Apache License, Version 2.0.
+
+using Nedev.ImageSharp.PixelFormats;
+
+namespace Nedev.ImageSharp.Drawing.Processing
+{
+    internal static class DrawingHelpers
+    {
+        /// <summary>
+        /// Convert a <see cref="DenseMatrix{Color}"/> to a <see cref="DenseMatrix{T}"/> of the given pixel type.
+        /// </summary>
+        public static DenseMatrix<TPixel> ToPixelMatrix<TPixel>(this DenseMatrix<Color> colorMatrix, Configuration configuration)
+            where TPixel : unmanaged, IPixel<TPixel>
+        {
+            var result = new DenseMatrix<TPixel>(colorMatrix.Columns, colorMatrix.Rows);
+            Color.ToPixel(configuration, colorMatrix.Span, result.Span);
+            return result;
+        }
+    }
+}

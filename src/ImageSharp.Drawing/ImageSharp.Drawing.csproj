@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Nedev.ImageSharp.Drawing</AssemblyName>
+    <AssemblyTitle>Nedev.ImageSharp.Drawing</AssemblyTitle>
+    <RootNamespace>Nedev.ImageSharp.Drawing</RootNamespace>
+    <PackageId>Nedev.ImageSharp.Drawing</PackageId>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <RepositoryUrl Condition="'$(RepositoryUrl)' == ''">https://github.com/SixLabors/ImageSharp.Drawing/</RepositoryUrl>
+    <PackageProjectUrl>$(RepositoryUrl)</PackageProjectUrl>
+    <PackageTags>Image Draw Shape Path Font</PackageTags>
+    <Description>An extension to ImageSharp that allows the drawing of images, paths, and text.</Description>
+    <TargetFramework>net8.0</TargetFramework>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+  
+  <ItemGroup>
+    <PackageReference Include="Nedev.Fonts" Version="1.0.0" />
+    <PackageReference Include="Nedev.ImageSharp" Version="1.0.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="" />
+  </ItemGroup>
+  <Import Project="..\..\shared-infrastructure\src\SharedInfrastructure\SharedInfrastructure.projitems" Label="Shared" />
+</Project>
